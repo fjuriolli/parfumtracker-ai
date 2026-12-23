@@ -38,7 +38,7 @@
     "shopping",
     "parfumtracker"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://parfumtracker.app/mcp",
   "supportUrl": "https://parfumtracker.app/contact",
   "privacyPolicyUrl": "https://parfumtracker.app/privacy",
