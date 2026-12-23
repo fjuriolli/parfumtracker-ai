@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "parfumtracker": {
+      "type": "http",
+      "url": "https://mcp.parfumtracker.app/mcp"
+    }
+  }
+}

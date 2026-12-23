@@ -1,0 +1,32 @@
+{
+  "name": "parfumtracker",
+  "owner": {
+    "name": "ParfumTracker",
+    "email": "support@parfumtracker.app"
+  },
+  "metadata": {
+    "description": "ParfumTracker plugins for Claude: fragrance price comparison across vetted US stores.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "parfumtracker",
+      "source": "./plugins/parfumtracker",
+      "description": "Compare current perfume and cologne prices across vetted US online fragrance stores. Search by name, brand, notes, accords, season or budget, see every store's price by bottle size with price per ml, check up to 180 days of price history, find price drops and compare stores.",
+      "version": "1.0.0",
+      "category": "shopping",
+      "keywords": [
+        "perfume",
+        "fragrance",
+        "cologne",
+        "perfume price comparison",
+        "fragrance price comparison",
+        "compare perfume prices",
+        "cologne price comparison",
+        "perfume price tracker",
+        "fragrance price tracker",
+        "perfume price history"
+      ]
+    }
+  ]
+}
